@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documentación — Carmen Abreu Marketing (exportar PDF)</title>
+  <style>
+    @page { size: A4; margin: 18mm; }
+    body {
+      font-family: "Segoe UI", system-ui, sans-serif;
+      font-size: 11pt;
+      line-height: 1.45;
+      color: #1f2937;
+      max-width: 190mm;
+      margin: 0 auto;
+      padding: 12mm;
+    }
+    h1 {
+      font-size: 21pt;
+      color: #2c416d;
+      border-bottom: 2px solid #77a1ff;
+      padding-bottom: 8px;
+      margin-top: 0;
+      page-break-after: avoid;
+    }
+    h2 {
+      font-size: 13pt;
+      color: #2c416d;
+      margin-top: 1.35em;
+      page-break-after: avoid;
+    }
+    p { margin: 0.45em 0; }
+    ul, ol { margin: 0.35em 0 0.75em 1.15em; }
+    li { margin: 0.2em 0; }
+    hr {
+      border: none;
+      border-top: 1px solid #e5e7eb;
+      margin: 1.25em 0;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 0.65em 0 1em;
+      font-size: 10pt;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #f9fafb; color: #2c416d; }
+    code {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 9.5pt;
+      background: #f3f4f6;
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    pre {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 9.5pt;
+      overflow-wrap: anywhere;
+      page-break-inside: avoid;
+    }
+    .meta { color: #4b5563; font-size: 10pt; margin-bottom: 1.1em; }
+    .fine { font-size: 10pt; color: #4b5563; font-style: italic; margin-top: 2em; }
+    a { color: #2c416d; }
+    @media print {
+      body { padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Documentación del sitio web — Carmen Abreu Marketing</h1>
+  <p class="meta">
+    <strong>Versión:</strong> 1.0 · <strong>Fecha:</strong> mayo de 2026 ·
+    <strong>Autor del proyecto:</strong> desarrollo inicial para marca personal Carmen Abreu (K).
+  </p>
+  <p class="meta"><strong>Exportar a PDF:</strong> en el navegador, <em>Imprimir</em> → <em>Guardar como PDF</em> (o “Microsoft Print to PDF”).</p>
+
+  <hr>
+
+  <h2>1. Objetivo</h2>
+  <p>Sitio web estático de personal branding que presenta servicios de marketing digital, comunidad y diseño, incluye una sección para solicitar presupuesto por servicios, un hueco preparado para incrustar un calendario de citas enlazado a <strong>abeneharo@gmail.com</strong> y un pie de página con enlaces a redes sociales (URLs de ejemplo a sustituir).</p>
+
+  <hr>
+
+  <h2>2. Archivos del proyecto</h2>
+  <table>
+    <thead>
+      <tr><th>Archivo</th><th>Descripción</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>index.html</code></td><td>Página única con todas las secciones (hero, sobre mí, propuesta de valor, servicios, formulario de presupuesto, bloque de calendario, contacto y pie).</td></tr>
+      <tr><td><code>styles.css</code></td><td>Paleta del manual de marca, tipografías montadas con Google Fonts, diseño responsive y menú móvil.</td></tr>
+      <tr><td><code>script.js</code></td><td>Año dinámico en el pie de página, menú hamburguesa en vista estrecha y validación ligera antes de usar Formspree.</td></tr>
+      <tr><td><code>DOCUMENTACION.md</code></td><td>Guía en Markdown (editable).</td></tr>
+      <tr><td><code>documentacion-print.html</code></td><td>Versión para imprimir / guardar como PDF desde el navegador.</td></tr>
+      <tr><td><code>DOCUMENTACION.pdf</code></td><td>Opcional: generable con <code>md-to-pdf</code> (véase sección 11).</td></tr>
+    </tbody>
+  </table>
+  <p>No se requiere servidor propio para la web: cualquier hospedaje de archivos estáticos es válido.</p>
+
+  <hr>
+
+  <h2>3. Identidad visual aplicada</h2>
+  <ul>
+    <li><strong>Tonos primarios:</strong> azul oscuro <code>#2C416D</code>, azul claro <code>#77A1FF</code> (equilibrio entre seriedad y cercanía).</li>
+    <li><strong>Secundarios:</strong> gris claro <code>#E5E7EB</code>, gris para texto <code>#4B5563</code>, blanco roto <code>#F9FAFB</code>.</li>
+    <li><strong>Acentos:</strong> verde menta <code>#A4E6C8</code>, lavanda <code>#C3B1E1</code> (detalles y highlights suaves).</li>
+    <li><strong>Tipografías (Google Fonts):</strong> <strong>Montserrat</strong> (400–800) para títulos, navegación, botones, precios y formularios; <strong>Farsan</strong> para texto corrido.</li>
+    <li><strong>Principios:</strong> diseño simple, minimalista, azul predominante, limpieza visual; fotografía recomendada: natural, luminosa, con espacio en blanco y azul suave cuando se añadan imágenes.</li>
+  </ul>
+  <p>Los logotipos finales pueden sustituir el bloque visual “K” del encabezado por SVG o PNG oficiales.</p>
+
+  <hr>
+
+  <h2>4. Contenido incluido</h2>
+  <ul>
+    <li><strong>Hero:</strong> profesión combinada y frases tipo “semilla / florecer”.</li>
+    <li><strong>Sobre mí:</strong> roles principales y creencias de comunicación auténtica.</li>
+    <li><strong>Propuesta de valor:</strong> texto alineado con la versión de marca.</li>
+    <li><strong>Servicios (tarifas del TFM):</strong>
+      <ul>
+        <li>Redes sociales: 350 €/mes (visitas dos días por semana).</li>
+        <li>Google Business: 60 € primer mes; 20 €/mes mantenimiento.</li>
+        <li>Carta física: 250 € pago único.</li>
+        <li>Web / menú: 450 € pago único; modificaciones adicionales 15–25 €.</li>
+      </ul>
+    </li>
+  </ul>
+  <p>Ante cambios de precios o condiciones, edita directamente las tarjetas en <code>index.html</code>.</p>
+
+  <hr>
+
+  <h2>5. Formulario de consulta de presupuesto</h2>
+  <p>El formulario está preparado para <strong>Formspree</strong> (sitios estáticos).</p>
+  <ol>
+    <li>Crea una cuenta en <a href="https://formspree.io/">https://formspree.io</a> y un nuevo formulario.</li>
+    <li>Copia el identificador de envío (por ejemplo <code>https://formspree.io/f/abcdefgh</code>).</li>
+    <li>En <code>index.html</code>, localiza <code>action="https://formspree.io/f/PLACEHOLDER"</code> y sustituye <code>PLACEHOLDER</code> por tu ID real.</li>
+    <li>Guarda y vuelve a subir los archivos al hosting.</li>
+  </ol>
+  <p><code>script.js</code> impide el envío si sigue figurando <code>PLACEHOLDER</code>, para evitar envíos fallidos durante las pruebas.</p>
+  <p><strong>Campos enviados:</strong> casillas de servicios (múltiples <code>name="servicio"</code>), nombre, email, teléfono opcional y mensaje. El asunto usa el campo oculto <code>_subject</code>.</p>
+  <p><strong>Privacidad (RGPD):</strong> el aviso bajo el formulario es orientativo. Ajusta el texto y añade política y consentimiento si procede según asesoramiento legal.</p>
+
+  <hr>
+
+  <h2>6. Calendario de citas y correo Google</h2>
+  <p>La sección <strong>«Reserva tu cita»</strong> incluye un marcador. Integración recomendada:</p>
+  <ol>
+    <li>Usar <strong>Calendly</strong>, <strong>Cal.com</strong>, <strong>TidyCal</strong> u <strong>Appointment schedules</strong> de Google Calendar con la cuenta <strong>abeneharo@gmail.com</strong>.</li>
+    <li>Conecta la herramienta a tu calendario principal para disponibilidad real.</li>
+    <li>Pega el <strong>iframe</strong> o <strong>script</strong> donde hoy está <code>#calendar-placeholder</code> (o reemplaza el interior de <code>calendar-shell</code>).</li>
+    <li>Prueba una reserva de prueba y verifica que el evento llega a Google Calendar.</li>
+  </ol>
+
+  <hr>
+
+  <h2>7. Recordatorios una semana antes</h2>
+  <ul>
+    <li>En <strong>Google Calendar</strong>, en <em>Configuración del calendario → Notificaciones de eventos</em>, define por ejemplo «1 semana antes» por correo o notificación.</li>
+    <li>Muchas herramientas de reservas envían correos propios de recordatorio: configura 7 días si está disponible.</li>
+    <li>Revisa notificaciones en la app móvil del calendario.</li>
+  </ul>
+
+  <hr>
+
+  <h2>8. Pie de página y redes sociales</h2>
+  <p>Los enlaces actuales apuntan a <code>#</code>. Sustituye cada <code>href</code> en el bloque <code>nav.social</code> por la URL real. Mantén <code>aria-label</code> para accesibilidad.</p>
+
+  <hr>
+
+  <h2>9. Cómo previsualizar en local</h2>
+  <ul>
+    <li>Abre <code>index.html</code> directamente en el navegador, o</li>
+    <li>Ejecuta en la carpeta del proyecto:<br><code>python -m http.server 8080</code><br>y visita <code>http://localhost:8080</code>.</li>
+  </ul>
+  <p>Para probar envíos del formulario hace falta el ID real de Formspree o cumplir reglas del proveedor sobre dominios.</p>
+
+  <hr>
+
+  <h2>10. Despliegue sugerido</h2>
+  <ul>
+    <li><strong>Netlify</strong> o <strong>Vercel:</strong> arrastra la carpeta o enlaza Git.</li>
+    <li><strong>GitHub Pages:</strong> publica la carpeta raíz del sitio estático.</li>
+  </ul>
+  <p>Coloca <code>index.html</code> en la raíz que sirva el hosting.</p>
+
+  <hr>
+
+  <h2>11. Generar PDF con Node (alternativa)</h2>
+  <p>Si tienes Node.js:</p>
+  <pre>npx --yes md-to-pdf DOCUMENTACION.md -o DOCUMENTACION.pdf</pre>
+  <p>Si prefieres no instalar dependencias, usa esta misma página <code>documentacion-print.html</code> → Imprimir → Guardar como PDF.</p>
+
+  <hr>
+
+  <h2>12. Mantenimiento rápido</h2>
+  <ul>
+    <li><strong>Tarifas o textos:</strong> edita <code>index.html</code>.</li>
+    <li><strong>Colores o tipografías:</strong> variables <code>:root</code> en <code>styles.css</code>.</li>
+    <li><strong>Nuevo servicio:</strong> nueva tarjeta en servicios + nueva casilla en el fieldset del formulario con <code>name="servicio"</code>.</li>
+  </ul>
+
+  <p class="fine">Fin del documento.</p>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 124" fill="none" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Logo Carmen Abreu Marketing</title>
+  <!-- Basado en logo final TFM: K en #77A1FF, rosa en asta, barra #2C416D con MARKETING en blanco -->
+  <path fill="#77A1FF" d="M26 92V16h14v34L64 16h17L48 50 86 92H68L41 60.5h-.5V92H26Z"/>
+  <g transform="translate(41 15)">
+    <circle cx="-1" cy="0" r="2.8" fill="#77A1FF"/>
+    <ellipse cx="-1" cy="-4.5" rx="3.8" ry="2" fill="#77A1FF" transform="rotate(-22)"/>
+    <ellipse cx="3" cy="-2" rx="3.8" ry="2" fill="#77A1FF" transform="rotate(52)"/>
+    <ellipse cx="-5" cy="-2" rx="3.8" ry="2" fill="#77A1FF" transform="rotate(-52)"/>
+  </g>
+  <rect x="12" y="96" width="88" height="22" fill="#2C416D"/>
+  <text x="56" y="111.5" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.2" font-weight="700" letter-spacing="0.26em">MARKETING</text>
+</svg>
